@@ -1,3 +1,4 @@
+# should produce a euocheisthai/gorldle-api:<revision> image
 ARG RUST_VERSION=1.87.0
 ARG APP_NAME=gorldle-back
 

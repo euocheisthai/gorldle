@@ -135,9 +135,9 @@ pub fn App() -> impl IntoView {
         })
     };
 
-    view! {
+    view! {w
         <main>
-            <h1>"gorldle"</h1>
+            <h1>"gorldle i mean dotadle"</h1>
             <p class="tagline">"guess the dota character of the day LMAO"</p>
 
             <Show when=move || !s.won.get() fallback=|| ()>
